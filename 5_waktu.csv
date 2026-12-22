@@ -1,0 +1,6 @@
+pulau,jumlah_titik,waktu_loop_ms,waktu_numpy_ms,selisih_luas
+Bali,95,0.04793,0.0160116,0
+Jawa,893,0.315434,0.0159973,0
+Sumatra,1442,0.518488,0.0222416,2.09548e-09
+Kalimantan (Borneo),2358,0.881451,0.0187222,9.31323e-10
+Papua (New Guinea),3612,1.17779,0.0197801,1.07102e-08

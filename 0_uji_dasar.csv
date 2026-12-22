@@ -1,0 +1,6 @@
+kasus,luas,cx,cy,orientasi,benar
+Persegi satuan (CCW),1,0.5,0.5,CCW,True
+Persegi satuan (CW),-1,0.5,0.5,CW,True
+Segitiga (0,0),(4,0),(0,3),6,1.33333,1,CCW,True
+Bentuk L (tak cembung),3,0.833333,0.833333,CCW,True
+Persegi 4x4 berlubang 1x1,15,2.03333,2.03333,-,True
